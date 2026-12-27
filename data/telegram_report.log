@@ -1,12 +1,11 @@
 --- Telegram Scrape Report ---
-Timestamp: 2026-12-27 18:08:57
+Timestamp: 2026-12-27 23:16:42
 Total Channels: 92
 Successful Scrapes: 39
 Failed Scrapes: 0
 
 --- Channels with Found Configs ---
 configx2ray: 70 configs
-confingv2raayng: 70 configs
 Farah_VPN: 70 configs
 freakconfig: 70 configs
 mdvpnsec: 70 configs
@@ -16,25 +15,26 @@ v2ray_configs_pool: 70 configs
 ConfigX2ray: 70 configs
 config_dooni: 70 configs
 GalaxyMVPN: 70 configs
+confingv2raayng: 69 configs
 v2rayng_1378: 62 configs
 azarbayjab1: 58 configs
 expressvpn_420: 51 configs
-tehranargo: 36 configs
+tehranargo: 41 configs
 masterserver1: 34 configs
 v2ngfast: 29 configs
-bored_vpn: 22 configs
-vistav2ray: 22 configs
+vistav2ray: 21 configs
+anty_filter: 18 configs
 capoit: 18 configs
 SafeNet_Server: 18 configs
+bored_vpn: 17 configs
 WarV2Ray: 17 configs
 v2ra_config: 17 configs
 v2raymelliii: 16 configs
 skivpn: 15 configs
 v2ray_god: 14 configs
-ZibaNabz: 14 configs
 v2ray_rolly: 13 configs
 vpnod: 13 configs
-anty_filter: 12 configs
+ZibaNabz: 12 configs
 mcv2rayng: 11 configs
 vpnkanfik: 9 configs
 proxystore11: 7 configs
