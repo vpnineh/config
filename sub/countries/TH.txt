@@ -1,21 +1,22 @@
-trojan://xa41heo0-f3pw-yb44-73e9-e7vh1q1w9ohw@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-30 | 09:56 ]
-trojan://2z61eis6-psrg-bzxo-4ipl-0zhhaswxatle@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://exacgui5-w0zk-c5ug-r54c-mthwr5dsn1en@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://3e7f67de-648e-4871-b51a-a225214d41ee@47.87.65.216:443?type=tcp&security=reality&sni=api.digital-help-prd.autodesk.com&fp=random&pbk=TRP10HqKUXEQ3O-cfsq93DycfBmbJe9KM36yvSa8Mmw#TH 🇹🇭 ┇ VLESS-TCP-RLT - Alibaba US Technology Co., Ltd. ┇ 47.87.65.216
-vless://3e7f67de-648e-4871-b51a-a225214d41ee@47.81.35.108:443?type=raw&security=reality&sni=www.primevideo.com&fp=chrome&pbk=TRP10HqKUXEQ3O-cfsq93DycfBmbJe9KM36yvSa8Mmw#TH 🇹🇭 ┇ VLESS-RAW-RLT - Alibaba US Technology Co., Ltd. ┇ 47.81.35.108
+trojan://jmvsn1dx-m0xe-i2ic-jnc7-rqo443ne7j9o@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-30 | 18:45 ]
+trojan://a7ts2ny5-vo6z-w2v9-95r5-96n6mnj4tez5@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://d6j69u3p-4d69-llzf-w5lk-smsroc0ylfk0@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443?type=tcp&security=reality&sni=anytype.io&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308#TH 🇹🇭 ┇ VLESS-TCP-RLT - CLOUDFOREST CO., LTD. ┇ 170.62.194.102
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.101:443?type=tcp&security=reality#TH 🇹🇭 ┇ VLESS-TCP-RLT - CLOUDFOREST CO., LTD. ┇ 170.62.194.101
 vless://3c52e091-6714-4915-949f-2149fe69951b@103.86.49.57:80?type=ws&security=none&path=/ws#TH 🇹🇭 ┇ VLESS-WS-NTLS - Bangmod Enterprise Co., Ltd. ┇ 103.86.49.57
+vmess://eyJ2IjoiMiIsInBzIjoiVEggXHVkODNjXHVkZGY5XHVkODNjXHVkZGVkIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEthb3B1IENsb3VkIEhLIExpbWl0ZWQgXHUyNTA3IDExOS40Ni41MS40NSIsImFkZCI6IjExOS40Ni41MS40NSIsInBvcnQiOjM3NTE1LCJpZCI6IjliNzZiYzMxLTE3YTUtNDQ1NC05MzRhLThkNWZiNjAyY2Q3MCIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCJ9
+vless://ec5d6408-23f6-4a78-ad39-7237ff366469@38.54.33.177:28722?type=tcp&security=none#TH 🇹🇭 ┇ VLESS-TCP-NTLS - Kaopu Cloud HK Limited ┇ 38.54.33.177
+vless://3c52e091-6714-4915-949f-2149fe69951b@116.206.124.228:80?type=ws&security=none&path=/ws#TH 🇹🇭 ┇ VLESS-WS-NTLS - Bangmod Enterprise Co., Ltd. ┇ 116.206.124.228
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.104:443?type=tcp&security=reality&sni=anytype.io&fp=chrome&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308#TH 🇹🇭 ┇ VLESS-TCP-RLT - CLOUDFOREST CO., LTD. ┇ 170.62.194.104
 vless://64f1b1f0-6544-41c0-9ebf-c57997383b63@119.59.98.52:443?type=tcp&security=tls&sni=www.cloudflare.com&fp=chrome#TH 🇹🇭 ┇ VLESS-TCP-TLS - 453 Ladplacout Jorakhaebua ┇ 119.59.98.52
-vmess://eyJ2IjoiMiIsInBzIjoiVEggXHVkODNjXHVkZGY5XHVkODNjXHVkZGVkIFx1MjUwNyBWTUVTUy1OT05FLU5UTFMgLSBLYW9wdSBDbG91ZCBISyBMaW1pdGVkIFx1MjUwNyAxMTkuNDYuNTEuNDUiLCJhZGQiOiIxMTkuNDYuNTEuNDUiLCJwb3J0IjozNzUxNSwiaWQiOiI5Yjc2YmMzMS0xN2E1LTQ0NTQtOTM0YS04ZDVmYjYwMmNkNzAiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJub25lIn0
+vmess://eyJ2IjoiMiIsInBzIjoiVEggXHVkODNjXHVkZGY5XHVkODNjXHVkZGVkIFx1MjUwNyBWTUVTUy1XUy1UTFMgLSA0NTMgTGFkcGxhY291dCBKb3Jha2hhZWJ1YSBcdTI1MDcgMTE5LjU5Ljk4LjM5IiwiYWRkIjoiMTE5LjU5Ljk4LjM5IiwicG9ydCI6MzAwMDEsImlkIjoiNGQyNGZiZGUtY2IwZS00MDI1LTk4ZWMtMjIyOTMzODQ3ZDNkIiwiYWlkIjo2NCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6ImF1dG8iLCJwYXRoIjoiL3BhdGgvMTkxMDE5MDcyOTI3IiwidGxzIjoidGxzIn0
 ss://YWVzLTI1Ni1nY206c3hhakNUd3JsSzB6bCt6bUhwWDBwMGpYSWZhdG56bEx6V2xTUTk1MEwxYz0@103.107.52.106:52351#TH 🇹🇭 ┇ SHADOWSOCKS-TCP-NTLS - Siamdata Communication Co.,Ltd. ┇ 103.107.52.106
 vless://4c642cae-1a6d-4e51-a1c3-fa5892437aa3@212.80.213.140:31557?type=ws&security=tls&path=/&sni=5465765525.ccfly.tech&fp=chrome#TH 🇹🇭 ┇ VLESS-WS-TLS - Siamdata Communication Co.,Ltd. ┇ 212.80.213.140
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@43.254.132.220:989#TH 🇹🇭 ┇ SHADOWSOCKS-TCP-NTLS - POPIDC powered by CSLoxinfo ┇ 43.254.132.220
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.101:443?type=tcp&security=reality#TH 🇹🇭 ┇ VLESS-TCP-RLT - CLOUDFOREST CO., LTD. ┇ 170.62.194.101
-vless://b44f9be6-c8e0-4cc9-8d5e-b63976d16e22@103.27.202.82:443?type=tcp&security=reality&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&pbk=TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw&sid=4cb9141a44121f49#TH 🇹🇭 ┇ VLESS-TCP-RLT - Bangmod Enterprise Co., Ltd. ┇ 103.27.202.82
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.104:443?type=tcp&security=reality&sni=anytype.io&fp=chrome&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308#TH 🇹🇭 ┇ VLESS-TCP-RLT - CLOUDFOREST CO., LTD. ┇ 170.62.194.104
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443?type=tcp&security=reality&sni=anytype.io&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308#TH 🇹🇭 ┇ VLESS-TCP-RLT - CLOUDFOREST CO., LTD. ┇ 170.62.194.102
-vless://ec5d6408-23f6-4a78-ad39-7237ff366469@38.54.33.177:28722?type=tcp&security=none#TH 🇹🇭 ┇ VLESS-TCP-NTLS - Kaopu Cloud HK Limited ┇ 38.54.33.177
-ss://YWVzLTI1Ni1nY206Q1RLOEdYRlFnS1lRRXJyZ2hQSmZaNnRr@27.131.164.85:47121#TH 🇹🇭 ┇ SHADOWSOCKS-TCP-NTLS - KIRZ Service Provider ┇ 27.131.164.85
-vless://3c52e091-6714-4915-949f-2149fe69951b@116.206.124.228:80?type=ws&security=none&path=/ws#TH 🇹🇭 ┇ VLESS-WS-NTLS - Bangmod Enterprise Co., Ltd. ┇ 116.206.124.228
+vless://3e7f67de-648e-4871-b51a-a225214d41ee@47.81.35.108:443?type=raw&security=reality&sni=www.primevideo.com&fp=chrome&pbk=TRP10HqKUXEQ3O-cfsq93DycfBmbJe9KM36yvSa8Mmw#TH 🇹🇭 ┇ VLESS-RAW-RLT - Alibaba US Technology Co., Ltd. ┇ 47.81.35.108
 vmess://eyJ2IjoiMiIsInBzIjoiVEggXHVkODNjXHVkZGY5XHVkODNjXHVkZGVkIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gQWxpYmFiYSBVUyBUZWNobm9sb2d5IENvLiwgTHRkLiBcdTI1MDcgOC4yMTMuMTk1LjM4IiwiYWRkIjoiOC4yMTMuMTk1LjM4IiwicG9ydCI6MzE2NzQsImlkIjoiNTljYjQ1NDctOTBkZi00YTQyLTgwYTktZjYxMGQxNWIwMzIzIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJwYXRoIjoiLzExMSJ9
-trojan://t65o9327-5rkq-j2c4-yvva-im9z6cihfvh0@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://uotojhrv-4386-mts0-afh8-auanmimqel10@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://3e7f67de-648e-4871-b51a-a225214d41ee@47.87.65.216:443?type=tcp&security=reality&sni=api.digital-help-prd.autodesk.com&fp=random&pbk=TRP10HqKUXEQ3O-cfsq93DycfBmbJe9KM36yvSa8Mmw#TH 🇹🇭 ┇ VLESS-TCP-RLT - Alibaba US Technology Co., Ltd. ┇ 47.87.65.216
+ss://YWVzLTI1Ni1nY206Q1RLOEdYRlFnS1lRRXJyZ2hQSmZaNnRr@27.131.164.85:47121#TH 🇹🇭 ┇ SHADOWSOCKS-TCP-NTLS - KIRZ Service Provider ┇ 27.131.164.85
+vless://b44f9be6-c8e0-4cc9-8d5e-b63976d16e22@103.27.202.82:443?type=tcp&security=reality&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&pbk=TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw&sid=4cb9141a44121f49#TH 🇹🇭 ┇ VLESS-TCP-RLT - Bangmod Enterprise Co., Ltd. ┇ 103.27.202.82
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@43.254.132.220:989#TH 🇹🇭 ┇ SHADOWSOCKS-TCP-NTLS - POPIDC powered by CSLoxinfo ┇ 43.254.132.220
+trojan://hcyr223n-dc89-vwl0-g0cr-pfx29r58gbyl@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://in8rb7gm-1ua3-u10r-tml0-8un0po6cnjp7@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
