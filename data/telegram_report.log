@@ -1,7 +1,7 @@
 --- Telegram Scrape Report ---
-Timestamp: 2027-01-02 09:39:13
+Timestamp: 2027-01-02 17:12:19
 Total Channels: 92
-Successful Scrapes: 41
+Successful Scrapes: 38
 Failed Scrapes: 0
 
 --- Channels with Found Configs ---
@@ -13,38 +13,35 @@ config_dooni: 70 configs
 GalaxyMVPN: 70 configs
 mdvpnsec: 63 configs
 azarbayjab1: 58 configs
-v2rayng_1378: 57 configs
-expressvpn_420: 48 configs
-confingv2raayng: 23 configs
-freakconfig: 21 configs
-v2ra_config: 20 configs
+v2rayng_1378: 45 configs
+expressvpn_420: 35 configs
+v2ra_config: 18 configs
 WarV2Ray: 17 configs
-ZibaNabz: 17 configs
-v2rayyngvpn: 16 configs
-configx2ray: 14 configs
 masterserver1: 14 configs
 v2ray_god: 14 configs
 vistav2ray: 14 configs
-ConfigX2ray: 14 configs
 v2ray_rolly: 13 configs
-SafeNet_Server: 13 configs
+ZibaNabz: 13 configs
 vpnod: 13 configs
 anty_filter: 12 configs
 mcv2rayng: 11 configs
 skivpn: 11 configs
 v2ngfast: 11 configs
+SafeNet_Server: 8 configs
 bored_vpn: 6 configs
-tehranargo: 5 configs
+ghalagyann: 6 configs
 vpnkanfik: 5 configs
+tehranargo: 4 configs
 v2raymelliii: 4 configs
-capoit: 3 configs
 spikevpn: 3 configs
-DALTON_PING: 2 configs
-dalton_ping: 2 configs
+capoit: 2 configs
+configx2ray: 2 configs
 sinavm: 2 configs
-ghalagyann: 1 configs
+ConfigX2ray: 2 configs
+freakconfig: 1 configs
+isvvpn: 1 configs
 proxystore11: 1 configs
+v2rayyngvpn: 1 configs
 Greenvpn2: 1 configs
-Movie_Centrall: 1 configs
 
 --- Failed Channels ---
